@@ -76,4 +76,4 @@ CHIP DMux {
     And(a=in,b=sel,out=b);
 }
 ```
-[圖片](https://github.com/huahua6207/pic/blob/main/IMG_20220115_021845.jpg)
+![圖片](https://github.com/huahua6207/pic/blob/main/IMG_20220115_021845.jpg)
