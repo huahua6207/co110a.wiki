@@ -1,3 +1,5 @@
+受同學指導，參考同學程式碼，非原創
+
 [nand2tetris](homework.md)
 
 ***
