@@ -171,3 +171,4 @@ CHIP DMux8Way {
     DMux(in=doo,sel=sel[0],a=g,b=h);
 }
 ```
+![圖片](https://github.com/huahua6207/pic/blob/main/IMG_20220115_024830.jpg)
