@@ -172,3 +172,4 @@ CHIP DMux8Way {
 }
 ```
 ![圖片](https://github.com/huahua6207/pic/blob/main/IMG_20220115_024830.jpg)
+![圖片](https://github.com/huahua6207/pic/blob/main/IMG_20220115_025110.jpg)
